@@ -1,0 +1,28 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.portfolio {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 20px;
+}
+
+.portfolio h1 {
+  font-size: 48px;
+  margin-bottom: 10px;
+}
+
+.portfolio p {
+  font-size: 18px;
+  margin: 8px;
+}
