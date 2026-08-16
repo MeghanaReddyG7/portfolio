@@ -62,8 +62,8 @@ function Home() {
               <h3>AI Study Buddy</h3>
 
               <p>
-                A student-focused project exploring useful AI-powered
-                experiences.
+                An AI-powered learning assistant with explanations, questions,
+                real-life examples, and quizzes.
               </p>
 
               <Link to="/case-studies/ai-study-buddy">
@@ -77,8 +77,8 @@ function Home() {
               <h3>StudyFlow</h3>
 
               <p>
-                A productivity-focused project designed around student
-                workflows.
+                A student productivity application combining study planning,
+                focused sessions, progress tracking, and AI-assisted features.
               </p>
 
               <Link to="/case-studies/studyflow">
@@ -89,16 +89,20 @@ function Home() {
             <article className="project-card">
               <p className="project-number">04</p>
 
-              <h3>Dealz</h3>
+              <h3>DealZ</h3>
 
               <p>
-                A practical application exploring deals and product
-                discovery.
+                An AI-powered shopping concierge exploring product discovery,
+                deal scoring, comparisons, and shopping recommendations.
               </p>
 
-              <Link to="/projects">
-                View Project →
-              </Link>
+              <a
+                href="https://github.com/MeghanaReddyG7/DealZ"
+                target="_blank"
+                rel="noreferrer"
+              >
+                View GitHub →
+              </a>
             </article>
 
             <article className="project-card">
@@ -107,13 +111,13 @@ function Home() {
               <h3>College Core</h3>
 
               <p>
-                A project built around the needs of a specific student user
-                group.
+                A project focused on building around the needs of a specific
+                student user group.
               </p>
 
-              <Link to="/projects">
-                View Project →
-              </Link>
+              <p className="project-label">Currently in progress</p>
+
+              <span>Building →</span>
             </article>
           </div>
         </section>

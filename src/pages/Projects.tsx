@@ -38,8 +38,8 @@ function Projects() {
           <p className="project-label">Lead Project</p>
 
           <p>
-            A complete web application with a clear use case and strong
-            evidence of practical development work.
+            A book discovery web application built to help users search and
+            explore books through a simple, responsive interface.
           </p>
 
           <div className="project-actions">
@@ -56,8 +56,8 @@ function Projects() {
           <h2>AI Study Buddy</h2>
 
           <p>
-            A student-focused project exploring how AI can be used to build
-            useful learning experiences.
+            An AI-powered learning assistant that provides explanations,
+            questions, real-life examples and quizzes for students.
           </p>
 
           <div className="project-actions">
@@ -74,8 +74,9 @@ function Projects() {
           <h2>StudyFlow</h2>
 
           <p>
-            A student and productivity-focused project designed around turning
-            an idea into a functional product.
+            A student productivity application combining study planning,
+            timetables, focused sessions, progress tracking and AI-assisted
+            functionality.
           </p>
 
           <div className="project-actions">
@@ -85,21 +86,26 @@ function Projects() {
           </div>
         </article>
 
-        {/* Dealz */}
+        {/* DealZ */}
         <article className="project-card">
           <p className="project-number">04</p>
 
-          <h2>Dealz</h2>
+          <h2>DealZ</h2>
 
           <p>
-            A practical application idea exploring deals and product
-            discovery.
+            An AI-powered shopping concierge exploring natural-language
+            product discovery, deal scoring, product comparisons and
+            personalized shopping recommendations.
           </p>
 
           <div className="project-actions">
-            <Link to="/projects">
-              View Project →
-            </Link>
+            <a
+              href="https://github.com/MeghanaReddyG7/DealZ"
+              target="_blank"
+              rel="noreferrer"
+            >
+              View GitHub →
+            </a>
           </div>
         </article>
 
@@ -114,10 +120,10 @@ function Projects() {
             student user group.
           </p>
 
+          <p className="project-label">Currently in progress</p>
+
           <div className="project-actions">
-            <Link to="/projects">
-              View Project →
-            </Link>
+            <span>Building →</span>
           </div>
         </article>
 
