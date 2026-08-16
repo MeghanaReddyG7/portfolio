@@ -2,32 +2,22 @@ import React from 'react'
 import ReactDOM from 'react-dom/client'
 import { BrowserRouter, Routes, Route } from 'react-router-dom'
 
+import Projects from './pages/Projects'
 import Home from './pages/Home'
+import BookVerse from './pages/BookVerse'
+import AIStudyBuddy from './pages/AIStudyBuddy'
+import StudyFlow from './pages/StudyFlow'
+import About from './pages/About'
+import Contact from './pages/Contact'
+
 import './style.css'
 
-function Projects() {
-  return <h1>Projects</h1>
-}
 
-function About() {
-  return <h1>About</h1>
-}
 
-function Contact() {
-  return <h1>Contact</h1>
-}
 
-function BookVerse() {
-  return <h1>BookVerse Case Study</h1>
-}
 
-function AIStudyBuddy() {
-  return <h1>AI Study Buddy Case Study</h1>
-}
 
-function StudyFlow() {
-  return <h1>StudyFlow Case Study</h1>
-}
+
 
 function App() {
   return (
